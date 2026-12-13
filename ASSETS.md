@@ -1,0 +1,13 @@
+# MEYBERT image manifest
+- `assets/images/asset-01.jpg`: supplied MEYBERT hero/material banner.
+- `assets/images/asset-05.jpg`: supplied product category collage.
+- `assets/images/asset-07.jpg`: supplied pull-out purified faucet feature.
+- `assets/images/asset-08.jpg`: supplied company introduction copy image.
+- `assets/images/asset-09.jpg`: supplied factory / warehouse / loading collage.
+- `assets/images/asset-10.jpg`: supplied showroom image.
+- `assets/images/asset-11.jpg`: supplied OEM/ODM process image.
+- `assets/images/asset-12.jpg`: supplied certification image.
+- `assets/images/asset-13.jpg`: supplied value proposition image.
+- `assets/images/asset-15.jpg`: supplied sales contact card.
+- `assets/images/asset-16.jpg`: supplied long-form Alibaba/Meybert visual page.
+- `assets/meybert-catalog.pdf`: supplied product catalog PDF.
